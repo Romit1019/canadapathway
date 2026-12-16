@@ -1,5 +1,13 @@
 [
   {
+    "number": "460",
+    "date": "December 16, 2026",
+    "type": "French-Language proficiency 2026-Version 2",
+    "invitations": "3000",
+    "crs": "424",
+    "tie_breaking": "November 30, 2026 at 16:33:44 UTC"
+  },
+  {
     "number": "459",
     "date": "December 14, 2026",
     "type": "Skilled Military Recruits, 2026-Version 1",
@@ -310,13 +318,5 @@
     "invitations": "271",
     "crs": "223",
     "tie_breaking": "May 31, 2026 at 18:13:49 UTC"
-  },
-  {
-    "number": "420",
-    "date": "June 23, 2026",
-    "type": "Canadian Experience Class",
-    "invitations": "4000",
-    "crs": "516",
-    "tie_breaking": "April 14, 2026 at 00:03:10 UTC"
   }
 ]
