@@ -1,5 +1,13 @@
 [
   {
+    "number": "461",
+    "date": "December 17, 2026",
+    "type": "Researchers with Canadian Work Experience, 2026-Version 2",
+    "invitations": "500",
+    "crs": "518",
+    "tie_breaking": "October 6, 2026 at 16:31:49 UTC"
+  },
+  {
     "number": "460",
     "date": "December 16, 2026",
     "type": "French-Language proficiency 2026-Version 2",
@@ -310,13 +318,5 @@
     "invitations": "4000",
     "crs": "475",
     "tie_breaking": "May 21, 2026 at  12:14:09 UTC"
-  },
-  {
-    "number": "421",
-    "date": "June 24, 2026",
-    "type": "Physicians with Canadian Work Experience, 2026-Version 1",
-    "invitations": "271",
-    "crs": "223",
-    "tie_breaking": "May 31, 2026 at 18:13:49 UTC"
   }
 ]
